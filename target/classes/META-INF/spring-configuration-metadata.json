@@ -1,0 +1,56 @@
+{
+  "groups": [
+    {
+      "name": "com.behl.overseer",
+      "type": "com.behl.overseer.configuration.OpenApiConfigurationProperties",
+      "sourceType": "com.behl.overseer.configuration.OpenApiConfigurationProperties"
+    },
+    {
+      "name": "com.behl.overseer.open-api",
+      "type": "com.behl.overseer.configuration.OpenApiConfigurationProperties$OpenAPI",
+      "sourceType": "com.behl.overseer.configuration.OpenApiConfigurationProperties"
+    },
+    {
+      "name": "com.behl.overseer.token",
+      "type": "com.behl.overseer.configuration.TokenConfigurationProperties",
+      "sourceType": "com.behl.overseer.configuration.TokenConfigurationProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "com.behl.overseer.open-api.api-version",
+      "type": "java.lang.String",
+      "sourceType": "com.behl.overseer.configuration.OpenApiConfigurationProperties$OpenAPI"
+    },
+    {
+      "name": "com.behl.overseer.open-api.description",
+      "type": "java.lang.String",
+      "sourceType": "com.behl.overseer.configuration.OpenApiConfigurationProperties$OpenAPI"
+    },
+    {
+      "name": "com.behl.overseer.open-api.enabled",
+      "type": "java.lang.Boolean",
+      "description": "Determines whether Swagger v3 API documentation and related endpoints are accessible bypassing Authentication and Authorization checks. Swagger endpoints are restricted by default.  Can be used in profile-specific configuration files to control access based on current environments.",
+      "sourceType": "com.behl.overseer.configuration.OpenApiConfigurationProperties$OpenAPI",
+      "defaultValue": false
+    },
+    {
+      "name": "com.behl.overseer.open-api.title",
+      "type": "java.lang.String",
+      "sourceType": "com.behl.overseer.configuration.OpenApiConfigurationProperties$OpenAPI"
+    },
+    {
+      "name": "com.behl.overseer.token.secret-key",
+      "type": "java.lang.String",
+      "description": "The symmetric secret-key used for both signing and verifying the signature of received access token(s) to ensure authenticity. The configured value must be Base64 encoded.",
+      "sourceType": "com.behl.overseer.configuration.TokenConfigurationProperties"
+    },
+    {
+      "name": "com.behl.overseer.token.validity",
+      "type": "java.lang.Integer",
+      "description": "The validity period of JWT access token(s) in minutes, post which the token expires and can no longer be used for authentication.",
+      "sourceType": "com.behl.overseer.configuration.TokenConfigurationProperties"
+    }
+  ],
+  "hints": []
+}
